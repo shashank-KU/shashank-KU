@@ -18,9 +18,9 @@
 
 I use large-scale omics data and statistics to answer biological questions. My work has moved from the **soil and human gut microbiome** to **multi-omics of the liver**: today I study how environmental chemicals and metabolism shape **metabolic dysfunction-associated steatotic liver disease (MASLD)**.
 
-- 🧪 **Now:** plasma and liver lipidomics, metabolomics and exposomics in MASLD (EDC-MASLD project, Örebro University)
+- 🧪 **Now:** plasma and liver lipidomics, metabolomics and exposomics in MASLD (EDC-MASLD project, Örebro University, Sweden)
 - 🐟 **Before:** feed–microbiome–host interactions in fish (*ImprovAFish*, NMBU, Norway)
-- 👶 **PhD:** early-life microbiome and host–microbe interactions (University of Copenhagen)
+- 👶 **PhD:** early-life microbiome and host–microbe interactions (University of Copenhagen, Denmark)
 - 🌱 **Earlier:** human gut and soil microbiome sequencing (CSIR-IGIB and MDU, India)
 
 ### 🛠️ Featured projects
