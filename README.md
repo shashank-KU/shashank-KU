@@ -50,4 +50,4 @@ Hands-on courses in metagenomics and functional genomics at the University of Co
 
 ---
 
-<p align="center"><i>Open to collaborations on multi-omics, the microbiome, the transcripts and the metabolites.</i></p>
+<p align="center"><i>Open to collaborations on multi-omics, the microbiome, the transcripts and the metabolites and the human diseases.</i></p>
