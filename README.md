@@ -46,7 +46,7 @@ I use large-scale omics data and statistics to answer biological questions. My w
 
 ### 🎓 Teaching
 
-Hands-on courses in metagenomics and functional genomics at the University of Copenhagen, NMBU and CSIR-IGIB, and a lecture on MASLD at Örebro University.
+Hands-on courses in metagenomics and functional genomics at the University of Copenhagen, NMBU and CSIR-IGIB.
 
 ---
 
